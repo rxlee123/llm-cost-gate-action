@@ -105,3 +105,13 @@ The full action is free under [MIT](LICENSE). For additional tooling:
 - Sibling Actions: [AgentEval CI](https://github.com/rxlee123/agent-eval-action) · [RAG Eval Gate](https://github.com/rxlee123/rag-eval-action) · [MCP Contract Lint](https://github.com/rxlee123/mcp-contract-lint-action)
 - Engineering guides: [rxlee123.github.io/#guides](https://rxlee123.github.io/#guides)
 - All CI gates: [rxlee123.github.io/#actions](https://rxlee123.github.io/#actions)
+
+## RannyX tools, servers & services
+
+Try [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
+
+Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
+
+[RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [LLM Cost & Retry-Storm Profiler Pro Kit ($19)](https://rxlee3.gumroad.com/l/qnrdk) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
+
+<!-- RannyX ecosystem links -->

@@ -1,5 +1,7 @@
 # LLM Cost & Retry-Storm Gate
 
+[![CI](https://github.com/rxlee123/llm-cost-gate-action/actions/workflows/ci.yml/badge.svg)](https://github.com/rxlee123/llm-cost-gate-action/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/rxlee123/llm-cost-gate-action)](https://github.com/rxlee123/llm-cost-gate-action/releases/tag/v1.0.0) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Catch a more expensive prompt or a retry loop before merging. This MIT GitHub Action reads local traces, estimates spend by model and checks three budgets. The Python 3.12 analyzer uses only the standard library. No provider credentials, prompt text or live API calls are needed.
 
 ## Try it
@@ -97,3 +99,9 @@ The full action is free under [MIT](LICENSE). For additional tooling:
 - [$19 LLM Cost & Retry-Storm Profiler Pro Kit](https://rxlee3.gumroad.com/l/qnrdk) — full profiler, circuit-breaker templates and multi-provider pricing tables.
 - [$39 RannyX Complete 5-in-1 AI Agent & MCP Engineering Suite](https://rxlee3.gumroad.com/l/qklfjg) — 521 tests, saves $52 versus separate kits.
 - [RannyX storefront](https://rxlee123.github.io/)
+
+## Related RannyX Actions & Engineering Guides
+
+- Sibling Actions: [AgentEval CI](https://github.com/rxlee123/agent-eval-action) · [RAG Eval Gate](https://github.com/rxlee123/rag-eval-action) · [MCP Contract Lint](https://github.com/rxlee123/mcp-contract-lint-action)
+- Engineering guides: [rxlee123.github.io/#guides](https://rxlee123.github.io/#guides)
+- All CI gates: [rxlee123.github.io/#actions](https://rxlee123.github.io/#actions)

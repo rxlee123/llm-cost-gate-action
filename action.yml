@@ -1,0 +1,57 @@
+name: LLM Cost and Retry Storm Gate
+description: Check token, estimated USD and retry budgets from local JSON or JSONL traces.
+author: RannyX
+branding:
+  icon: dollar-sign
+  color: orange
+inputs:
+  trace-file:
+    description: Path to normalized JSON or JSONL calls
+    required: true
+  max-total-cost-usd:
+    description: Maximum estimated USD (blank disables)
+    default: ''
+  max-retry-ratio:
+    description: Maximum retry calls divided by all calls
+    default: '0.15'
+  max-p95-tokens-per-call:
+    description: Maximum nearest-rank p95 input plus output tokens (zero disables)
+    default: '0'
+  pricing-file:
+    description: Optional JSON model price overrides in USD per million tokens
+    default: ''
+  fail-on-breach:
+    description: Fail the step if any enabled budget is exceeded
+    default: 'true'
+outputs:
+  status:
+    description: pass or fail
+    value: ${{ steps.gate.outputs.status }}
+  total-cost-usd:
+    description: Estimated total USD
+    value: ${{ steps.gate.outputs.total-cost-usd }}
+  retry-ratio:
+    description: Retry fraction
+    value: ${{ steps.gate.outputs.retry-ratio }}
+  retry-waste-usd:
+    description: Estimated cost of failed calls followed by retries
+    value: ${{ steps.gate.outputs.retry-waste-usd }}
+  report-path:
+    description: Absolute JSON report path on runner
+    value: ${{ steps.gate.outputs.report-path }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - id: gate
+      shell: bash
+      env:
+        TRACE_FILE: ${{ inputs.trace-file }}
+        MAX_COST: ${{ inputs.max-total-cost-usd }}
+        MAX_RETRY: ${{ inputs.max-retry-ratio }}
+        MAX_TOKENS: ${{ inputs.max-p95-tokens-per-call }}
+        PRICING_FILE: ${{ inputs.pricing-file }}
+        ENFORCE: ${{ inputs.fail-on-breach }}
+      run: python -I "$GITHUB_ACTION_PATH/src/llm_cost_gate.py"

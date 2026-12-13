@@ -1,0 +1,43 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pytest && python -m pytest -q
+      - uses: ./
+        id: gate
+        with:
+          trace-file: examples/llm-traces.jsonl
+          max-total-cost-usd: '0.01'
+          max-retry-ratio: '0.25'
+          max-p95-tokens-per-call: '2500'
+      - uses: ./
+        id: warn
+        with:
+          trace-file: examples/llm-traces.jsonl
+          fail-on-breach: 'false'
+      - name: Verify outputs and report
+        env:
+          STATUS: ${{ steps.gate.outputs.status }}
+          WARN: ${{ steps.warn.outputs.status }}
+          REPORT: ${{ steps.gate.outputs.report-path }}
+          TOTAL: ${{ steps.gate.outputs.total-cost-usd }}
+          RATIO: ${{ steps.gate.outputs.retry-ratio }}
+          WASTE: ${{ steps.gate.outputs.retry-waste-usd }}
+        run: |
+          test "$STATUS" = pass && test "$WARN" = fail || exit 1
+          python - <<'PY'
+          import json, os
+          with open(os.environ['REPORT']) as source:
+              assert json.load(source)['tokens']['p95'] == 2500
+          assert list(map(float, map(os.environ.get, ['TOTAL', 'RATIO', 'WASTE']))) == [0.0076, 0.25, 0.0025]
+          PY

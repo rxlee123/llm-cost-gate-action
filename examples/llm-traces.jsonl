@@ -1,0 +1,4 @@
+{"model":"gpt-4o","input_tokens":1000,"output_tokens":0,"cached_tokens":0,"latency_ms":2500,"status":429,"request_id":"a","attempt":1}
+{"model":"gpt-4o","input_tokens":1000,"output_tokens":200,"cached_tokens":400,"latency_ms":800,"status":200,"request_id":"a","attempt":2}
+{"model":"gemini-2.5-flash","input_tokens":1000,"output_tokens":80,"latency_ms":450,"status":"ok","request_id":"b"}
+{"model":"gpt-4o-mini","input_tokens":2000,"output_tokens":500,"latency_ms":600,"status":"ok","request_id":"c"}

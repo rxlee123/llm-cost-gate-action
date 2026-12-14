@@ -122,3 +122,6 @@ Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [LLM Cost & Retry-Storm Profiler Pro Kit ($19)](https://rxlee3.gumroad.com/l/qnrdk) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).
 
 <!-- RannyX ecosystem links -->
+
+
+Context packing: [llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478) — stdlib prompt/RAG budget audit.

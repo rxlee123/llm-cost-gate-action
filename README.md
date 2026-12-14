@@ -102,6 +102,7 @@ The full action is free under [MIT](LICENSE). For additional tooling:
 
 - [$19 LLM Cost & Retry-Storm Profiler Pro Kit](https://rxlee3.gumroad.com/l/qnrdk) — full profiler, circuit-breaker templates and multi-provider pricing tables.
 - [$39 RannyX Complete 5-in-1 AI Agent & MCP Engineering Suite](https://rxlee3.gumroad.com/l/qklfjg) — 521 tests, saves $52 versus separate kits.
+- [$49 7-in-1 All-Access Suite](https://rxlee3.gumroad.com/l/memccg) — saves $80 compared with buying all seven kits separately.
 - [RannyX storefront](https://rxlee123.github.io/)
 
 ## Related RannyX Actions & Engineering Guides

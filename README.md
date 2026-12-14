@@ -110,6 +110,8 @@ The full action is free under [MIT](LICENSE). For additional tooling:
 
 Try [LLM Cost Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html) or browse the [full seven-tool directory](https://rxlee123.github.io/tools/) — free browser tools with no CDN dependencies.
 
+Paired MCP server: [llm-cost-mcp-server](https://github.com/rxlee123/llm-cost-mcp-server) · Official MCP Registry ID: `io.github.rxlee123/llm-cost-mcp-server`.
+
 Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](https://github.com/rxlee123/agent-ci-mcp-server) (`io.github.rxlee123/agent-ci-mcp-server`, `ghcr.io/rxlee123/agent-ci-mcp-server`), [mcp-guard-mcp-server](https://github.com/rxlee123/mcp-guard-mcp-server) (`io.github.rxlee123/mcp-guard-mcp-server`, `ghcr.io/rxlee123/mcp-guard-mcp-server`), and [rag-eval-mcp-server](https://github.com/rxlee123/rag-eval-mcp-server) (`io.github.rxlee123/rag-eval-mcp-server`, `ghcr.io/rxlee123/rag-eval-mcp-server`).
 
 [RannyX Engineering Studio fixed-scope services](https://rxlee123.github.io/#services) · [LLM Cost & Retry-Storm Profiler Pro Kit ($19)](https://rxlee3.gumroad.com/l/qnrdk) · [Complete 5-in-1 Suite ($39)](https://rxlee3.gumroad.com/l/qklfjg).

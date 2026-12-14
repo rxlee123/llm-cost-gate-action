@@ -125,3 +125,5 @@ Related live Official MCP Registry / GHCR Docker servers: [agent-ci-mcp-server](
 
 
 Context packing: [llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478) — stdlib prompt/RAG budget audit.
+
+Tool #20: [LLM Context-Window Packer](https://rxlee123.github.io/tools/llm-context-window-packer.html) — fit prompts, RAG context, and tool output to a model budget.

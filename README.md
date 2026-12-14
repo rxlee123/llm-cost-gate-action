@@ -92,6 +92,10 @@ python -m pip install pytest
 python -m pytest -q
 ```
 
+## Retry-storm audit
+
+Model a retry storm with the free [Retry-Storm Simulator](https://rxlee123.github.io/tools/llm-retry-storm-simulator.html), or run the zero-dependency [llm_retry_audit.py audit CLI](https://gist.github.com/rxlee123/78c0ff33c2f18c1aa8094c0d263766ac).
+
 ## Optional resources
 
 The full action is free under [MIT](LICENSE). For additional tooling:
